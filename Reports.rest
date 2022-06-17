@@ -1,0 +1,30 @@
+
+`tobackup-report` generates an email containing the current state of the backup archive.
+
+It displays the size of each incremental backup.
+
+Example : ::
+
+    ======================
+    Backup archives report
+    ======================
+    
+    Archives daily :
+    2019/09/07 = 25T
+    2019/09/06 = 25T
+    2019/09/05 = 25T
+    2019/09/04 = 25T
+    2019/09/03 = 25T
+    2019/09/02 = 25T
+    2019/08/31 = 25T
+    
+    Archives weekly :
+    2019/09/08 = 25T
+    2019/08/25 = 25T
+    2019/08/18 = 25T
+    
+    Archives monthly :
+    2019/09/01 = 25T
+    2019/08/01 = 25T
+    2019/07/01 = 24T
+
